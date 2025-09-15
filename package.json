@@ -1,0 +1,39 @@
+{
+  "name": "mircaz",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "preview": "pnpm run preview:landing-page & pnpm run preview:marketing-app & pnpm run preview:admin-console & pnpm run preview:merchant-app & pnpm run preview:dashboard-app",
+    "preview:landing-page": "pnpm --filter @mircaz/landing-page preview",
+    "preview:marketing-app": "pnpm --filter @mircaz/marketing-app preview",
+    "preview:merchant-app": "pnpm --filter @mircaz/merchant-app preview",
+    "preview:admin-console": "pnpm --filter @mircaz/admin-console preview",
+    "preview:dashboard-app": "pnpm --filter @mircaz/dashboard-app preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@preact/preset-vite": "^2.10.2",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.32.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "postcss": "^8.5.6",
+    "tailwindcss": "3.4.10",
+    "typescript": "5.8.3",
+    "typescript-eslint": "^8.39.0",
+    "vite": "^7.0.6"
+  },
+  "dependencies": {
+    "preact": "^10.27.0",
+    "react-router-dom": "^7.7.1"
+  }
+}

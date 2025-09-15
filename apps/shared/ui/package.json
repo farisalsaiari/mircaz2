@@ -1,0 +1,33 @@
+{
+  "name": "@mircaz/ui-shared",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.es.js",
+      "require": "./dist/index.cjs.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build:ts": "tsc --project tsconfig.json",
+    "build:vite": "vite build",
+    "build": "pnpm run build:ts && pnpm run build:vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1"
+  },
+  "peerDependencies": {
+    "preact": "^10.27.0"
+  }
+}

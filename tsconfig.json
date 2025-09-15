@@ -1,0 +1,53 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "lib": [
+            "DOM",
+            "DOM.Iterable",
+            "ESNext"
+        ],
+        "allowJs": false,
+        "skipLibCheck": true,
+        "strict": true,
+        "forceConsistentCasingInFileNames": true,
+        "moduleResolution": "Node",
+        "resolveJsonModule": true,
+        "esModuleInterop": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "jsx": "react-jsx",
+        "jsxImportSource": "preact",
+        "baseUrl": ".",
+        "paths": {
+            "@shared/*": [
+                "apps/shared/*"
+            ],
+            "@logic/*": [
+                "apps/shared/logic/*"
+            ],
+            "@types/*": [
+                "apps/shared/types/*"
+            ],
+            "@ui/*": [
+                "apps/shared/ui/*"
+            ],
+            "@api/*": [
+                "apps/shared/api/*"
+            ],
+            "@mircaz/ui-shared": [
+                "apps/shared/ui/src/index.ts"
+            ]
+        }
+    },
+    "include": [
+        "apps/**/*",
+        "server/**/*",
+        "infrastructure/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "build"
+    ]
+}

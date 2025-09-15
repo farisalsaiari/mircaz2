@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        font-family: 'Inter', system-ui, sans-serif;
+    }
+}
+
+@layer utilities {
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Sidebar text transitions */
+    .sidebar-text {
+        transition: opacity 200ms ease-in-out;
+        opacity: 0;
+    }
+
+    .sidebar-collapsed .sidebar-text {
+        opacity: 0;
+    }
+
+    .sidebar-collapsing .sidebar-text {
+        opacity: 0;
+        transition-duration: 100ms;
+    }
+
+    .sidebar-expanding .sidebar-text {
+        opacity: 0;
+        transition-delay: 0ms;
+    }
+
+    .sidebar-expanded .sidebar-text {
+        opacity: 1;
+        transition-delay: 50ms;
+    }
+}
